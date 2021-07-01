@@ -1,0 +1,2 @@
+01/07/2021 - Organised work on Trello, sub-dividing work into smaller categories; Assessed the current content of the code and ran it on a new local environment; 
+To do for next week: Work on the DB read functionality, as currently it does not extract required data.
